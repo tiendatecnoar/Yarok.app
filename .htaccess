@@ -1,0 +1,5 @@
+DirectoryIndex index.php
+
+# API scripts viven directamente bajo /api, evitamos reescrituras hacia public/
+RewriteEngine On
+RewriteRule ^api/ - [L]
